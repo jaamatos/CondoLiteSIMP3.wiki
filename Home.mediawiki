@@ -1,0 +1,12 @@
+## # Welcome to the CondoLiteSIMP3 wiki!
+in memory João Espírito Santo
+---
+On 2003 my dearest friend João Espírito Santo challenge me to write a solution to control his Condo with 3 floors and 6 joint owners. That first version was on Excel and VBA.
+
+Now I want to gite a step forward and redesign it over VB.net on the same free spirit and to his memory... thank you, and RIP.
+
+
+-----
+
+
+
